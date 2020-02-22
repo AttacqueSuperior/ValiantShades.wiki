@@ -10,9 +10,9 @@ Note that the project requires Red Alert 2 and Yuri's Revenge assets to function
 
 If you need to install the content manually, copy `ra2.mix` and `language.mix` from RA2 installations/discs and `ra2md.mix` and `langmd.mix` from YR installations/discs to the following folders (optionally `theme.mix` and `thememd.mix` as well for music):
 
-* Windows: `<user>\AppData\Roaming\OpenRA` or it's legacy fallback: `<user>\My Documents\OpenRA\Content\ra2\`
+* Windows: `<user>\AppData\Roaming\OpenRA\Content\ra2\` or it's legacy fallback: `<user>\My Documents\OpenRA\Content\ra2\`
 * Mac OSX: `~/Library/Application Support/OpenRA/Content/ra2/`
-* Linux: `$XDG_CONFIG_HOME (default: ~/.config/openra)` or it's legacy fallback: `~/.openra/Content/ra2/`
+* Linux: `$XDG_CONFIG_HOME` (default: `~/.config/openra`) or it's legacy fallback: `~/.openra/Content/ra2/`
  
 Valiant Shades is compatible with the Red Alert 1 stereo music pack of the Yuri's Revenge mod Red-Resurrection's but not compatible with the originally supplied RA1 mono soundtrack. In order to install this asset, you need to download it from the [Red-Resurrection Discord](https://discord.gg/euzS5e7) and copy it to the above respectable folder.
 
